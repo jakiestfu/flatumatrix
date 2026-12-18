@@ -7,6 +7,20 @@ import { Flow, boundary, axis, seat, cell, wall, detailCount } from '../apps/lab
 import { WaveBands } from '../apps/lab/src/wave-bands.ts'
 import { AutoTension, Tank, phaseOf, meltdownPatch } from '../apps/lab/src/reservoir.ts'
 
+test('the console opens on the first top pick with Porta Potty at 45% unless overridden', () => {
+  const { preset, config } = decode('')
+  assert.equal(preset, topPresets[0])
+  assert.equal(preset, 'wet')
+  assert.equal(config.space, 'studio')
+  assert.equal(config.reverb, 0.45)
+  assert.equal(encode(preset, config), '?preset=wet')
+  assert.equal(decode('?reverb=0').config.reverb, 0)
+  const shared = decode('?preset=trumpet&reverb=0.18')
+  assert.equal(shared.preset, 'trumpet')
+  assert.equal(shared.config.reverb, 0.18)
+  assert.equal(encode(shared.preset, shared.config), '?preset=trumpet&reverb=0.18')
+})
+
 test('short preset URLs, sparse changes and complete preset-free patches round-trip', () => {
   for (const id of Object.keys(presets)) {
     const p = labPreset(id)
@@ -30,7 +44,7 @@ test('short preset URLs, sparse changes and complete preset-free patches round-t
   assert.deepEqual(
     decode('?preset=__proto__&space=nope&pressure=-10&seed=1.5&wetness=.25&m.pressure=sine_0.5_0')
       .config,
-    settings({ ...labPreset('trumpet'), wetness: 0.25 }),
+    settings({ ...labPreset('wet'), wetness: 0.25 }),
   )
 })
 
@@ -190,7 +204,7 @@ test('short releases move tracers through the throat and closure isolates both s
 test('sound selection replaces source lanes but preserves even muted room controls and automation', () => {
   const fresh = labPreset('squeaker')
   assert.equal(fresh.space, 'studio')
-  assert.equal(fresh.reverb, 0.18)
+  assert.equal(fresh.reverb, 0.45)
   assert.equal(presets.squeaker.reverb, 0)
   const room = { space: 'longHall', reverb: 0, reverbTone: 0.61, reverbDecay: 0.94 }
   const lane = { shape: 'rise', period: 2.2, depth: 0.65 }

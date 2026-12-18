@@ -10,15 +10,17 @@ import {
   type Settings,
   type Space,
 } from '@flatumatrix/core'
+import { topPresets } from './bank.ts'
 
 export const keys = Object.keys(defaults) as (keyof Settings)[]
 // The listening room belongs to the console. Keep the core presets dry.
 const roomKeys = ['space', 'reverb', 'reverbTone', 'reverbDecay'] as const
+export const portaPottyMix = 0.45
 export function labPreset(id: Preset, previous?: Patch): Patch {
   const next = settings({
     ...presets[id],
     space: 'studio',
-    reverb: 0.18,
+    reverb: portaPottyMix,
     reverbDecay: 0.5,
     reverbTone: spaces.studio.tone,
   })
@@ -36,7 +38,7 @@ export function labPreset(id: Preset, previous?: Patch): Patch {
 export function decode(search: string) {
   const q = new URLSearchParams(search)
   const id = q.get('preset')
-  const preset: Preset = id && Object.hasOwn(presets, id) ? (id as Preset) : 'trumpet'
+  const preset = id && Object.hasOwn(presets, id) ? (id as Preset) : topPresets[0]
   const config = labPreset(preset)
   for (const key of keys) {
     const mod = q.get('m.' + key)

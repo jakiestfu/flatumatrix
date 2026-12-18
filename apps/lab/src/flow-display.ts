@@ -151,9 +151,9 @@ function draw(
     stroke(fill, 0.55)
   }
   // Hard bands of light pick out the bevels on the clamp and flange.
-  const alloy = ['#191631', '#38365f', '#64719e', '#9dbbd5', '#fff0ca']
+  const alloy = ['#111e2d', '#293e50', '#5c7b8c', '#a4c2c6', '#fff0cf']
   const oxide = ['#57152a', '#ae1a29', '#fc4129', '#ff7840', '#ffe08d']
-  const rubber = ['#090b19', '#101526', '#161c37', '#313755', '#575e78']
+  const rubber = ['#080e19', '#101a25', '#172838', '#304251', '#536977']
   const faces: {
     a: Point
     b: Point
@@ -277,9 +277,9 @@ function draw(
         ctx.lineTo(a.x + 1, a.y)
       }
     }
-    if (layer >= 2) stroke(['', '#f3841516', '#ffba3f1c', '#ff4c262b', '#2aafff38'][layer], 7)
+    if (layer >= 2) stroke(['', '#f3841516', '#ffba3f1c', '#ff4c262b', '#4dffdc38'][layer], 7)
     stroke(
-      ['#d4875a91', '#ffb442', '#fff4b0', '#fa776b', '#7ad6ff'][layer],
+      ['#d4875a91', '#ffb442', '#fff4b0', '#fa776b', '#85ffe0'][layer],
       [1.5, 2, 2.25, 2.4, 1.4][layer] * (1 - zoom * 0.62),
     )
   }
@@ -315,7 +315,7 @@ function draw(
   }
   ctx.globalAlpha = 1 - zoom
   line(rim, gap ? '#ffe595' : '#ff765b', 2.6 + 2 * clamp(f.contact))
-  if (f.film) line(ring(0, gap + 8), '#6aa8ff', 2 + 4 * f.film)
+  if (f.film) line(ring(0, gap + 8), '#7de8dc', 2 + 4 * f.film)
   ctx.globalAlpha = 1
   if (zoom) iris(ctx, ring, gap, f.film, zoom, true)
   if (gap && view.playing && !view.still) glint(ctx, rim[10], 36 * clamp(f.flow), true)

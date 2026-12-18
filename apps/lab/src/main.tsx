@@ -49,11 +49,11 @@ import {
 import { Kbd } from '@/components/ui/kbd'
 import { Guide, Research, GitHubStar } from './Guide'
 import { useExamples } from './Install'
-import { modes, order } from './bank'
+import { modes, order, topPresets } from './bank'
 import { PresetBrowser } from './PresetBrowser'
 import { Motion } from './Motion'
 import { Scope } from './Scope'
-import { decode, encode, labPreset, urlEditor } from './links'
+import { decode, encode, labPreset, portaPottyMix, urlEditor } from './links'
 import './style.css'
 
 const groups = [
@@ -99,6 +99,7 @@ function App() {
   const [params, setParams] = useState(initial.config)
   const [linked, setLinked] = useState(false)
   const [preset, setPreset] = useState<Preset>(initial.preset)
+  const [topOnly, setTopOnly] = useState(() => topPresets.includes(initial.preset))
   const [seedText, setSeedText] = useState(String(params.seed))
   const recording = useRef<Float32Array[]>([])
   const [take, setTake] = useState<Float32Array[]>([])
@@ -386,15 +387,7 @@ function App() {
         if (target.closest('[role="slider"]')) return
         e.preventDefault()
         if (e.repeat) return
-        const next =
-          order[
-            (order.indexOf(preset) + (e.key === 'ArrowRight' ? 1 : -1) + order.length) %
-              order.length
-          ]
-        const held = press.current
-        load(next)
-        press.current = held
-        void start()
+        step(e.key === 'ArrowRight' ? 1 : -1)
       }
     }
     function up(e: KeyboardEvent) {
@@ -434,6 +427,7 @@ function App() {
       setParams(config)
       setSeedText(String(config.seed))
       setPreset(preset)
+      setTopOnly(topPresets.includes(preset))
       setLinked(false)
       setCopied(false)
     }
@@ -534,8 +528,11 @@ function App() {
     download(samples, 'live')
   }
 
-  function step(direction: number) {
-    load(order[(order.indexOf(preset) + direction + order.length) % order.length])
+  function step(direction: -1 | 1) {
+    const bank = topOnly ? topPresets : order
+    const held = press.current
+    load(bank[(bank.indexOf(preset) + direction + bank.length) % bank.length])
+    press.current = held
     transport.current?.focus({ preventScroll: true })
     void start()
   }
@@ -666,7 +663,11 @@ function App() {
             </Button>
             <PresetBrowser
               preset={preset}
-              onSelect={(name) => load(name)}
+              topOnly={topOnly}
+              onSelect={(name, ranked) => {
+                setTopOnly(ranked)
+                load(name)
+              }}
               restoreFocus={() => transport.current?.focus({ preventScroll: true })}
             />
             <Button variant="outline" size="icon" aria-label="Next preset" onClick={() => step(1)}>
@@ -816,7 +817,7 @@ function App() {
                       const space = value as Space
                       update({
                         space,
-                        reverb: params.reverb || 0.32,
+                        reverb: params.reverb || (space === 'studio' ? portaPottyMix : 0.32),
                         reverbDecay: 0.5,
                         reverbTone: spaces[space].tone,
                       })

@@ -87,7 +87,7 @@ test('stream writes only WAV bytes with the exact patch, rate, volume and tail',
     'packages/cli/flatumatrix.mjs',
     'ignition',
     '--reverb',
-    '.18',
+    String(input.reverb),
     '--stream',
     '--rate',
     '24000',
@@ -95,7 +95,10 @@ test('stream writes only WAV bytes with the exact patch, rate, volume and tail',
   const { status, stdout, stderr } = spawnSync(process.execPath, args)
   assert.equal(status, 0)
   assert.equal(stderr.length, 0)
-  assert.deepEqual(stdout, Buffer.from(encodeWav(render(input, 24000), 24000)))
+  assert(
+    stdout.equals(Buffer.from(encodeWav(render(input, 24000), 24000))),
+    'stream differs from the offline WAV',
+  )
   for (const conflict of [
     ['--all'],
     ['--stats'],

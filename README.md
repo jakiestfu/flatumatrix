@@ -1,5 +1,7 @@
 # Flatumatrix
 
+[![Flatumatrix running the Wet preset with live airflow, waveform, and frequency readings](design/flight-console.png)](https://jakiestfu.github.io/flatumatrix/)
+
 The **Institute of Applied Flatulence (IAF)** built **Flatumatrix**, a procedural audio synthesis engine, to answer one question. How much can you tell about a seal by listening to it close?
 
 Open **F.A.R.T.** (Fluid Acoustics Research Terminal), the [interactive demo](https://jakiestfu.github.io/flatumatrix/), and select **Squeaker**. Listen to the last instant of the note. The rise in pitch comes from **Sphinctron**, the engine’s pressure-driven “valve” simulation. Press **L** to inspect the release at half speed.
@@ -50,7 +52,7 @@ Use Node 22.13 or newer and the pnpm version in package.json. Run pnpm install -
 
 ```sh
 pnpm render --list
-pnpm render wet --seed 47 --pressure 0.75 --reverb 0.18 --out samples/take.wav --stats
+pnpm render wet --seed 47 --pressure 0.75 --reverb 0.45 --out samples/take.wav --stats
 pnpm render clappy --sweep tension:0.1:0.7:7 --out samples/sweep --stats
 pnpm render --config settings.json --out samples/from-lab.wav
 pnpm measure samples/from-lab.wav
@@ -110,9 +112,11 @@ The flight console runs locally with bundled fonts. [Flight components](apps/lab
 
 The demo runs independently of GitHub. Its Source code dialog includes the core, web and CLI source files. The persistent **Star on GitHub** button and the link in Source both use the `repository.url` field in the root `package.json`. The display names Porta Potty, Gas Chamber and The Flathedral map to the stable room IDs `studio`, `chamber` and `longHall`.
 
-Press **P** for the [preset archive](design/preset-archive.png). Search 28 sounds by name or filter by family. Each graphic is generated from the acoustic settings. Use ↓ to move from search into the grid, arrow keys to browse and Enter to select. The console starts in Porta Potty at 18% mix. Selecting a sound carries over your room, mix, brightness, decay and any room modulation. Library presets default to a dry render.
+The console opens on **Wet** with **Porta Potty** at **45% mix**. Selecting a sound carries over your room, mix, brightness, decay and any room modulation. Library presets default to a dry render.
 
-Choose **Top presets** to see the [ranked shortlist](design/top-presets.png). The current order is Clappy, Low gurgle, Wet, Falling glide, Squeaker, Low drone and Breathy flutter. Edit `topPresets` in [bank.ts](apps/lab/src/bank.ts) to change the picks and their order. Stars mark these sounds across the archive. Rank is independent of the permanent FL number, shared links and left/right audition order.
+Press **P** for [Top presets](design/top-presets.png). The arrows cycle through Wet, Clappy, Low gurgle, Falling glide, Squeaker, Low drone and Breathy flutter. Edit `topPresets` in [bank.ts](apps/lab/src/bank.ts) to change the order and starting sound. The console shows the rank while the archive keeps each sound’s permanent FL number.
+
+Select a sound from **All** or a family to cycle through the [full archive](design/preset-archive.png). Typing in search from Top presets searches all 28 sounds. Use ↓ to move from search into the grid, arrow keys to browse and Enter to select. Each graphic is generated from the acoustic settings.
 
 The [startup sequence](design/boot.png) opens automatically on the first visit. It stays open until you choose **Enter console** or press Esc. If the browser blocks autoplay, select **Enable sound**. Use **B** to replay anytime. Ignition plays a single 4.8-second acceleration with a 23% output level and a fading squeak. This uses the same `play()` API as the code panel, with its own copy of the Ignition preset and the default room. It leaves the loaded patch, moisture meter and recordings untouched. Ignition plays alone. Blip and Handshake remain available in the preset archive. [Hear the full sequence](samples/poot-sequence.wav).
 
@@ -126,7 +130,7 @@ Release **Fire**, **Space** or **F** to rearm immediately. The envelope and room
 
 Enable **Loop**, then tap **Fire**, **Space** or **F** to sustain hands-free. The same voice keeps running across the preset duration, including modulation, Auto Tension and moisture. Tap again or press **S** to stop. Turning Loop off releases the note with its normal decay. A held key or pointer keeps sustaining until released. Enabling Loop during a one-shot starts a held take.
 
-The shuffle button changes only the seed. **Reset params** keeps the selected preset, restores its factory seed and modulation, and resets the room to Porta Potty at 18%. Use browser Back to recover the previous edits. Reverb is the only room effect. Changing room preset, duration, seed or the number of pressure pulses stops the current take. Other changes ramp in the playing voice.
+The shuffle button changes only the seed. **Reset params** keeps the selected preset, restores its factory seed and modulation, and resets the room to Porta Potty at 45%. Use browser Back to recover the previous edits. Reverb is the only room effect. Changing room preset, duration, seed or the number of pressure pulses stops the current take. Other changes ramp in the playing voice.
 
 ### Installation and examples
 

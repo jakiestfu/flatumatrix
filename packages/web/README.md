@@ -48,16 +48,16 @@ For a live instrument, call `synth.setPlaybackRate(0.5)` during playback and `sy
 
 ## Fade the whole room
 
-The lab uses a single timed note for its moisture alarm. Rise takes the mix from 18% to 100% in four seconds. After 1.5 seconds at full mix, Fade reduces the output over the final two seconds. Volume includes the room return. The `play` promise also waits for the remaining silent room tail.
+The lab uses a single timed note for its moisture alarm. Rise takes the current mix (45% by default) to 100% in four seconds. After 1.5 seconds at full mix, Fade reduces the output over the final two seconds. Volume includes the room return. The `play` promise also waits for the remaining silent room tail.
 
 ```ts
 import { play } from '@flatumatrix/web'
 
 await play('wet', {
   duration: 7.5, pulses: 1, volume: 0.4,
-  space: 'longHall', reverb: 0.18, reverbDecay: 1,
+  space: 'longHall', reverb: 0.45, reverbDecay: 1,
   modulation: {
-    reverb: { shape: 'rise', depth: 0.82, period: 4 },
+    reverb: { shape: 'rise', depth: 0.55, period: 4 },
     volume: { shape: 'fade', depth: 0.4, period: 2 },
   },
 })

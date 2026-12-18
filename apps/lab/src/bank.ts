@@ -40,12 +40,11 @@ export const modes: Record<Preset, string> = {
 // Display numbers stay stable when a new preset joins an existing family.
 export const order = Object.keys(modes) as Preset[]
 
-// Curated in display order. Keep this separate from families so the archive
-// numbers, links, and left/right traversal remain stable as the picks change.
-export const topPresets: readonly Preset[] = [
+// The first pick opens the console. Ranking never changes archive numbers.
+export const topPresets: readonly [Preset, ...Preset[]] = [
+  'wet',
   'clappy',
   'gurgle',
-  'wet',
   'glide',
   'squeaker',
   'drone',

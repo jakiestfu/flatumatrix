@@ -16,13 +16,14 @@ const featured = 'Top presets'
 const groups = Object.keys(families) as (keyof typeof families)[]
 const familyOf = (key: Preset) =>
   groups.find((g) => (families[g] as readonly Preset[]).includes(key))!
-const numberOf = (key: Preset) => String(order.indexOf(key) + 1).padStart(2, '0')
+const numberOf = (key: Preset, bank: readonly Preset[] = order) =>
+  String(bank.indexOf(key) + 1).padStart(2, '0')
 const colors = {
-  Airflow: '#9ae4ff',
-  Tonal: '#75ffd1',
-  Contact: '#ff935a',
-  Liquid: '#bda1ff',
-  'Tongue flutter': '#ffe37d',
+  Airflow: 'var(--line)',
+  Tonal: 'var(--gold)',
+  Contact: 'var(--red)',
+  Liquid: 'var(--mint)',
+  'Tongue flutter': 'var(--cream)',
 }
 
 // Closed polar traces, analogous to an XY scope. Each ring samples the same
@@ -84,16 +85,18 @@ const Signature = memo(function Signature({ id, large = false }: { id: Preset; l
 
 export function PresetBrowser({
   preset,
+  topOnly,
   onSelect,
   restoreFocus,
 }: {
   preset: Preset
-  onSelect: (name: Preset) => void
+  topOnly: boolean
+  onSelect: (name: Preset, ranked: boolean) => void
   restoreFocus: () => void
 }) {
   const [open, setOpen] = useState(false)
   const [query, setQuery] = useState('')
-  const [group, setGroup] = useState('All')
+  const [group, setGroup] = useState(topOnly ? featured : 'All')
   const [hover, setHover] = useState(preset)
   const list = useRef<HTMLDivElement>(null)
   const ranked = group === featured
@@ -129,7 +132,7 @@ export function PresetBrowser({
         if (v) {
           setHover(preset)
           setQuery('')
-          setGroup('All')
+          setGroup(topOnly ? featured : 'All')
         }
       }}
     >
@@ -141,7 +144,7 @@ export function PresetBrowser({
           aria-label={'Browse presets · ' + modes[preset]}
           aria-keyshortcuts="P"
         >
-          <span className="bank-index">{numberOf(preset)}</span>
+          <span className="bank-index">{numberOf(preset, topOnly ? topPresets : order)}</span>
           <strong>{modes[preset]}</strong>
           <LayoutGrid />
         </Button>
@@ -167,7 +170,10 @@ export function PresetBrowser({
               aria-label="Search presets"
               placeholder="Search"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => {
+                setQuery(e.target.value)
+                if (ranked && e.target.value.trim()) setGroup('All')
+              }}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && options.length === 1) {
                   e.preventDefault()
@@ -178,7 +184,7 @@ export function PresetBrowser({
           </label>
         </div>
         <div className="catalog-groups">
-          {['All', featured, ...groups].map((g) => (
+          {[featured, 'All', ...groups].map((g) => (
             <Button
               key={g}
               variant="outline"
@@ -238,13 +244,13 @@ export function PresetBrowser({
                 onPointerEnter={() => setHover(key)}
                 onFocus={() => setHover(key)}
                 onClick={() => {
-                  onSelect(key)
+                  onSelect(key, ranked)
                   setOpen(false)
                 }}
               >
                 {ranked ? (
                   <b aria-hidden className="pick-rank">
-                    {String(topPresets.indexOf(key) + 1).padStart(2, '0')}
+                    {numberOf(key, topPresets)}
                   </b>
                 ) : (
                   <small aria-hidden>
