@@ -808,7 +808,8 @@ main button.reset-params:enabled:hover {background:var(--gold);color:var(--ink)}
 /* Keep the shutdown controls available from the first frame of ignition. */
 .flight-console .eu-emg-dock {
   --hazard:#ff4e2d;
-  inset:50% auto auto 50%;translate:-50% -50%;transform:none;
+  /* Keep centering independent of the EVA entrance and exit transforms. */
+  inset:0;margin:auto;height:fit-content;transform:none;
   width:min(92vw,560px);max-height:96dvh;overflow:auto;
   display:grid;grid-template-columns:100%;gap:clamp(12px,2.8dvh,24px);
   padding:clamp(22px,4.5dvh,42px) clamp(17px,4vw,42px);
