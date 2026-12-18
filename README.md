@@ -1,6 +1,8 @@
+[![Flatumatrix running the Wet preset with live airflow, waveform, and frequency readings](design/flight-console.png)](https://jakiestfu.github.io/flatumatrix/)
+
 # Flatumatrix
 
-[![Flatumatrix running the Wet preset with live airflow, waveform, and frequency readings](design/flight-console.png)](https://jakiestfu.github.io/flatumatrix/)
+A high-fidelity computational framework for nonlinear intergluteal aeroacoustics and rectopneumatics, written in typescript
 
 **Institute of Applied Flatulence (IAF) · Division of Computational Flatulodynamics**
 
