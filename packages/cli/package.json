@@ -1,0 +1,26 @@
+{
+  "name": "@flatumatrix/cli",
+  "version": "0.4.0",
+  "description": "Offline rendering and analysis for the Flatumatrix synthesis engine",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jakiestfu/flatumatrix.git",
+    "directory": "packages/cli"
+  },
+  "type": "module",
+  "bin": {
+    "flatumatrix": "./flatumatrix.mjs"
+  },
+  "files": [
+    "flatumatrix.mjs",
+    "acoustics.mjs",
+    "compare.mjs",
+    "fit.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@flatumatrix/core": "workspace:^"
+  }
+}

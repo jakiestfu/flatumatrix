@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.registry/
+samples/
+references/**/*.wav
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store

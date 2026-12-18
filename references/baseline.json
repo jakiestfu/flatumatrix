@@ -1,0 +1,1835 @@
+{
+  "version": "0.1.0",
+  "edges": [
+    125,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "seeds": [
+    37,
+    127,
+    809
+  ],
+  "bank": [
+    "airy",
+    "whisper",
+    "puff",
+    "flutter",
+    "trumpet",
+    "chirp",
+    "drone",
+    "double",
+    "clappy",
+    "snap",
+    "rattle",
+    "staccato",
+    "wet",
+    "crackle",
+    "gurgle",
+    "sputter"
+  ],
+  "renders": [
+    [
+      {
+        "file": "samples/baseline/airy-37.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 1.12,
+        "features": {
+          "seconds": 1.116,
+          "rmsDb": -22.2666,
+          "crestDb": 13.1889,
+          "onsetMs": 70,
+          "halfTime": 0.3692,
+          "modulationDb": 3.9227,
+          "attacksHz": 0.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1361,
+          "bands": [
+            0.00844496,
+            0.0609088,
+            0.212465,
+            0.198242,
+            0.295436,
+            0.192702,
+            0.0298478,
+            0.00195319
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/whisper-37.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 1.82,
+        "features": {
+          "seconds": 1.816,
+          "rmsDb": -31.6833,
+          "crestDb": 13.0745,
+          "onsetMs": 88,
+          "halfTime": 0.337,
+          "modulationDb": 6.732,
+          "attacksHz": 11.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 519,
+          "bands": [
+            0.0242326,
+            0.1645,
+            0.480161,
+            0.227861,
+            0.0890315,
+            0.0136008,
+            0.000592152,
+            0.0000202366
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/puff-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.218,
+        "features": {
+          "seconds": 0.218,
+          "rmsDb": -22.2848,
+          "crestDb": 11.6447,
+          "onsetMs": 30,
+          "halfTime": 0.4404,
+          "modulationDb": 5.0205,
+          "attacksHz": 4.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1369,
+          "bands": [
+            0.0150687,
+            0.0596239,
+            0.187194,
+            0.204071,
+            0.313244,
+            0.185608,
+            0.0331225,
+            0.00206803
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/flutter-37.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 1.288,
+        "features": {
+          "seconds": 1.286,
+          "rmsDb": -23.154,
+          "crestDb": 14.074,
+          "onsetMs": 136,
+          "halfTime": 0.3639,
+          "modulationDb": 5.4388,
+          "attacksHz": 4.7,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 936,
+          "bands": [
+            0.211223,
+            0.14242,
+            0.163068,
+            0.144533,
+            0.193496,
+            0.124743,
+            0.0192483,
+            0.00126818
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/trumpet-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.882,
+        "features": {
+          "seconds": 0.882,
+          "rmsDb": -15.2834,
+          "crestDb": 8.97,
+          "onsetMs": 22,
+          "halfTime": 0.3651,
+          "modulationDb": 7.4538,
+          "attacksHz": 1.1,
+          "voiced": 1,
+          "pitchHz": 133,
+          "centerHz": 323,
+          "bands": [
+            0.171008,
+            0.376547,
+            0.312633,
+            0.0957353,
+            0.0322127,
+            0.0105252,
+            0.00125304,
+            0.000085633
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/chirp-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.25,
+        "features": {
+          "seconds": 0.25,
+          "rmsDb": -13.846,
+          "crestDb": 8.9292,
+          "onsetMs": 12,
+          "halfTime": 0.408,
+          "modulationDb": 8.1092,
+          "attacksHz": 4,
+          "voiced": 1,
+          "pitchHz": 205,
+          "centerHz": 408,
+          "bands": [
+            0.00201798,
+            0.456681,
+            0.374129,
+            0.121692,
+            0.0379788,
+            0.00671955,
+            0.000724699,
+            0.0000565503
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/drone-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 2.26,
+        "features": {
+          "seconds": 2.26,
+          "rmsDb": -22.3382,
+          "crestDb": 11.287,
+          "onsetMs": 36,
+          "halfTime": 0.3522,
+          "modulationDb": 11.5583,
+          "attacksHz": 46.5,
+          "voiced": 0.99,
+          "pitchHz": 60,
+          "centerHz": 239,
+          "bands": [
+            0.453923,
+            0.302151,
+            0.15257,
+            0.0595881,
+            0.0263755,
+            0.00511195,
+            0.000271768,
+            0.00000993125
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/double-37.wav",
+        "event": 1,
+        "start": 0.04,
+        "end": 0.372,
+        "features": {
+          "seconds": 0.332,
+          "rmsDb": -15.592,
+          "crestDb": 9.393,
+          "onsetMs": 22,
+          "halfTime": 0.4398,
+          "modulationDb": 11.1783,
+          "attacksHz": 6,
+          "voiced": 0.75,
+          "pitchHz": 113,
+          "centerHz": 342,
+          "bands": [
+            0.243602,
+            0.350081,
+            0.258135,
+            0.101725,
+            0.0350871,
+            0.0100418,
+            0.00123935,
+            0.0000884652
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/double-37.wav",
+        "event": 2,
+        "start": 0.462,
+        "end": 0.772,
+        "features": {
+          "seconds": 0.31,
+          "rmsDb": -18.9214,
+          "crestDb": 10.2322,
+          "onsetMs": 26,
+          "halfTime": 0.3871,
+          "modulationDb": 10.5323,
+          "attacksHz": 16.1,
+          "voiced": 0.82,
+          "pitchHz": 87,
+          "centerHz": 315,
+          "bands": [
+            0.158882,
+            0.519009,
+            0.196194,
+            0.0825142,
+            0.0318716,
+            0.010262,
+            0.0011731,
+            0.0000932992
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/clappy-37.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 0.684,
+        "features": {
+          "seconds": 0.68,
+          "rmsDb": -19.6139,
+          "crestDb": 16.8386,
+          "onsetMs": 12,
+          "halfTime": 0.4235,
+          "modulationDb": 18.8486,
+          "attacksHz": 54.4,
+          "voiced": 0.24,
+          "pitchHz": 26,
+          "centerHz": 320,
+          "bands": [
+            0.245814,
+            0.40792,
+            0.216443,
+            0.081835,
+            0.0325778,
+            0.0125322,
+            0.00247424,
+            0.000403726
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/snap-37.wav",
+        "event": 1,
+        "start": 0.006,
+        "end": 0.122,
+        "features": {
+          "seconds": 0.116,
+          "rmsDb": -21.1662,
+          "crestDb": 17.4407,
+          "onsetMs": 14,
+          "halfTime": 0.5,
+          "modulationDb": 19.138,
+          "attacksHz": 43.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 320,
+          "bands": [
+            0.264669,
+            0.39566,
+            0.223195,
+            0.0676702,
+            0.0338896,
+            0.0118587,
+            0.00263156,
+            0.000426268
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/rattle-37.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 1.392,
+        "features": {
+          "seconds": 1.388,
+          "rmsDb": -16.0853,
+          "crestDb": 14.0955,
+          "onsetMs": 28,
+          "halfTime": 0.3285,
+          "modulationDb": 17.1276,
+          "attacksHz": 56.2,
+          "voiced": 0.16,
+          "pitchHz": 56,
+          "centerHz": 271,
+          "bands": [
+            0.291711,
+            0.3998,
+            0.210784,
+            0.0665301,
+            0.0243782,
+            0.00603092,
+            0.000672603,
+            0.0000924396
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-37.wav",
+        "event": 1,
+        "start": 0.036,
+        "end": 0.302,
+        "features": {
+          "seconds": 0.266,
+          "rmsDb": -14.5399,
+          "crestDb": 12.8033,
+          "onsetMs": 26,
+          "halfTime": 0.5639,
+          "modulationDb": 16.391,
+          "attacksHz": 52.6,
+          "voiced": 0.56,
+          "pitchHz": 48,
+          "centerHz": 325,
+          "bands": [
+            0.2927,
+            0.372135,
+            0.205558,
+            0.0788991,
+            0.0332198,
+            0.0144989,
+            0.00255979,
+            0.000428728
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-37.wav",
+        "event": 2,
+        "start": 0.38,
+        "end": 0.642,
+        "features": {
+          "seconds": 0.262,
+          "rmsDb": -16.4707,
+          "crestDb": 14.5512,
+          "onsetMs": 26,
+          "halfTime": 0.4351,
+          "modulationDb": 17.1584,
+          "attacksHz": 61.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 332,
+          "bands": [
+            0.288091,
+            0.360859,
+            0.212438,
+            0.0897972,
+            0.0304582,
+            0.0151985,
+            0.00270741,
+            0.000451355
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-37.wav",
+        "event": 3,
+        "start": 0.728,
+        "end": 1.674,
+        "features": {
+          "seconds": 0.946,
+          "rmsDb": -16.9149,
+          "crestDb": 15.1909,
+          "onsetMs": 24,
+          "halfTime": 0.4186,
+          "modulationDb": 16.8437,
+          "attacksHz": 37,
+          "voiced": 0.34,
+          "pitchHz": 47,
+          "centerHz": 316,
+          "bands": [
+            0.312874,
+            0.365467,
+            0.200229,
+            0.0720115,
+            0.033239,
+            0.0131811,
+            0.00257789,
+            0.000420177
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/wet-37.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 0.718,
+        "features": {
+          "seconds": 0.714,
+          "rmsDb": -18.1961,
+          "crestDb": 15.4609,
+          "onsetMs": 42,
+          "halfTime": 0.3333,
+          "modulationDb": 12.2943,
+          "attacksHz": 35,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 380,
+          "bands": [
+            0.21644,
+            0.274709,
+            0.32198,
+            0.128997,
+            0.0450265,
+            0.0105998,
+            0.00197335,
+            0.000275497
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/wet-37.wav",
+        "event": 2,
+        "start": 0.788,
+        "end": 1.084,
+        "features": {
+          "seconds": 0.296,
+          "rmsDb": -21.3981,
+          "crestDb": 15.5994,
+          "onsetMs": 42,
+          "halfTime": 0.277,
+          "modulationDb": 12.5446,
+          "attacksHz": 37.2,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 366,
+          "bands": [
+            0.181838,
+            0.282328,
+            0.382805,
+            0.103594,
+            0.0378076,
+            0.0096761,
+            0.00173654,
+            0.000214825
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/crackle-37.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 0.52,
+        "features": {
+          "seconds": 0.518,
+          "rmsDb": -14.6979,
+          "crestDb": 13.0768,
+          "onsetMs": 18,
+          "halfTime": 0.3745,
+          "modulationDb": 11.2968,
+          "attacksHz": 40.5,
+          "voiced": 0.24,
+          "pitchHz": 172,
+          "centerHz": 355,
+          "bands": [
+            0.0909931,
+            0.559056,
+            0.208361,
+            0.0910339,
+            0.0356597,
+            0.0113978,
+            0.00279085,
+            0.000707246
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/gurgle-37.wav",
+        "event": 1,
+        "start": 0.006,
+        "end": 1.834,
+        "features": {
+          "seconds": 1.828,
+          "rmsDb": -20.932,
+          "crestDb": 18.2464,
+          "onsetMs": 156,
+          "halfTime": 0.36,
+          "modulationDb": 11.0447,
+          "attacksHz": 31.2,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 464,
+          "bands": [
+            0.145066,
+            0.193167,
+            0.39489,
+            0.171655,
+            0.0767663,
+            0.0167285,
+            0.00164438,
+            0.000082764
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-37.wav",
+        "event": 1,
+        "start": 0.06,
+        "end": 0.384,
+        "features": {
+          "seconds": 0.324,
+          "rmsDb": -16.9454,
+          "crestDb": 14.5384,
+          "onsetMs": 10,
+          "halfTime": 0.3951,
+          "modulationDb": 14.0988,
+          "attacksHz": 34,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 339,
+          "bands": [
+            0.207027,
+            0.3285,
+            0.328718,
+            0.0942439,
+            0.0293954,
+            0.0102253,
+            0.00164709,
+            0.000243324
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-37.wav",
+        "event": 2,
+        "start": 0.486,
+        "end": 0.81,
+        "features": {
+          "seconds": 0.324,
+          "rmsDb": -18.7765,
+          "crestDb": 16.1298,
+          "onsetMs": 30,
+          "halfTime": 0.3333,
+          "modulationDb": 16.2616,
+          "attacksHz": 46.3,
+          "voiced": 0.09,
+          "pitchHz": 22,
+          "centerHz": 361,
+          "bands": [
+            0.227753,
+            0.333939,
+            0.260475,
+            0.121882,
+            0.0420361,
+            0.0114463,
+            0.0021498,
+            0.000319272
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-37.wav",
+        "event": 3,
+        "start": 0.912,
+        "end": 1.2,
+        "features": {
+          "seconds": 0.288,
+          "rmsDb": -20.0067,
+          "crestDb": 16.5592,
+          "onsetMs": 28,
+          "halfTime": 0.3403,
+          "modulationDb": 15.5978,
+          "attacksHz": 45.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 346,
+          "bands": [
+            0.20612,
+            0.334889,
+            0.311326,
+            0.0916369,
+            0.0445555,
+            0.00942335,
+            0.00176542,
+            0.000283988
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "file": "samples/baseline/airy-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.132,
+        "features": {
+          "seconds": 1.132,
+          "rmsDb": -22.5695,
+          "crestDb": 13.3305,
+          "onsetMs": 54,
+          "halfTime": 0.3922,
+          "modulationDb": 3.9832,
+          "attacksHz": 0.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1376,
+          "bands": [
+            0.00828871,
+            0.0517966,
+            0.217627,
+            0.196796,
+            0.294978,
+            0.19602,
+            0.0324796,
+            0.00201366
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/whisper-127.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 1.802,
+        "features": {
+          "seconds": 1.8,
+          "rmsDb": -31.8995,
+          "crestDb": 12.7431,
+          "onsetMs": 64,
+          "halfTime": 0.3711,
+          "modulationDb": 6.3147,
+          "attacksHz": 8.3,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 527,
+          "bands": [
+            0.0255908,
+            0.151948,
+            0.480626,
+            0.233307,
+            0.094019,
+            0.0138603,
+            0.00062913,
+            0.0000203022
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/puff-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.218,
+        "features": {
+          "seconds": 0.218,
+          "rmsDb": -22.2508,
+          "crestDb": 13.0867,
+          "onsetMs": 28,
+          "halfTime": 0.422,
+          "modulationDb": 5.1811,
+          "attacksHz": 4.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1378,
+          "bands": [
+            0.0150949,
+            0.0656073,
+            0.184957,
+            0.218041,
+            0.290782,
+            0.187668,
+            0.0357233,
+            0.00212567
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/flutter-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.286,
+        "features": {
+          "seconds": 1.286,
+          "rmsDb": -23.3354,
+          "crestDb": 13.4427,
+          "onsetMs": 42,
+          "halfTime": 0.353,
+          "modulationDb": 5.1614,
+          "attacksHz": 3.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 946,
+          "bands": [
+            0.210245,
+            0.143326,
+            0.169937,
+            0.132955,
+            0.193754,
+            0.127032,
+            0.0214356,
+            0.00131646
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/trumpet-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.882,
+        "features": {
+          "seconds": 0.882,
+          "rmsDb": -15.2131,
+          "crestDb": 8.8767,
+          "onsetMs": 18,
+          "halfTime": 0.4014,
+          "modulationDb": 7.5574,
+          "attacksHz": 1.1,
+          "voiced": 1,
+          "pitchHz": 130,
+          "centerHz": 324,
+          "bands": [
+            0.172739,
+            0.369293,
+            0.313309,
+            0.102911,
+            0.029938,
+            0.010361,
+            0.0013608,
+            0.0000880161
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/chirp-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.25,
+        "features": {
+          "seconds": 0.25,
+          "rmsDb": -13.548,
+          "crestDb": 9.1565,
+          "onsetMs": 10,
+          "halfTime": 0.408,
+          "modulationDb": 8.8856,
+          "attacksHz": 4,
+          "voiced": 1,
+          "pitchHz": 205,
+          "centerHz": 411,
+          "bands": [
+            0.0011838,
+            0.464303,
+            0.363167,
+            0.127382,
+            0.0364581,
+            0.00670317,
+            0.000748335,
+            0.0000548699
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/drone-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 2.25,
+        "features": {
+          "seconds": 2.25,
+          "rmsDb": -22.1131,
+          "crestDb": 11.0392,
+          "onsetMs": 34,
+          "halfTime": 0.3404,
+          "modulationDb": 11.6802,
+          "attacksHz": 48.9,
+          "voiced": 1,
+          "pitchHz": 60,
+          "centerHz": 240,
+          "bands": [
+            0.439694,
+            0.315164,
+            0.153743,
+            0.0593056,
+            0.0265958,
+            0.0052084,
+            0.000278405,
+            0.00000989836
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/double-127.wav",
+        "event": 1,
+        "start": 0.03,
+        "end": 0.774,
+        "features": {
+          "seconds": 0.744,
+          "rmsDb": -18.3282,
+          "crestDb": 10.8319,
+          "onsetMs": 24,
+          "halfTime": 0.3011,
+          "modulationDb": 10.0377,
+          "attacksHz": 13.4,
+          "voiced": 0.77,
+          "pitchHz": 99,
+          "centerHz": 327,
+          "bands": [
+            0.183794,
+            0.47435,
+            0.207644,
+            0.0904074,
+            0.0318043,
+            0.0104584,
+            0.00144694,
+            0.0000952473
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/clappy-127.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 0.684,
+        "features": {
+          "seconds": 0.682,
+          "rmsDb": -19.2115,
+          "crestDb": 16.6481,
+          "onsetMs": 14,
+          "halfTime": 0.3519,
+          "modulationDb": 20.1564,
+          "attacksHz": 54.3,
+          "voiced": 0.48,
+          "pitchHz": 29,
+          "centerHz": 312,
+          "bands": [
+            0.259478,
+            0.423936,
+            0.194591,
+            0.0755889,
+            0.0311176,
+            0.0121536,
+            0.00269618,
+            0.000439162
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/snap-127.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 0.12,
+        "features": {
+          "seconds": 0.116,
+          "rmsDb": -20.3685,
+          "crestDb": 16.6856,
+          "onsetMs": 16,
+          "halfTime": 0.5,
+          "modulationDb": 20.1769,
+          "attacksHz": 43.1,
+          "voiced": 1,
+          "pitchHz": 24,
+          "centerHz": 324,
+          "bands": [
+            0.285336,
+            0.402626,
+            0.166545,
+            0.0894521,
+            0.0404751,
+            0.0126034,
+            0.00247685,
+            0.000484318
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/rattle-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.368,
+        "features": {
+          "seconds": 1.368,
+          "rmsDb": -16.1393,
+          "crestDb": 14.3329,
+          "onsetMs": 26,
+          "halfTime": 0.3436,
+          "modulationDb": 17.8424,
+          "attacksHz": 58.5,
+          "voiced": 0.17,
+          "pitchHz": 25,
+          "centerHz": 274,
+          "bands": [
+            0.319904,
+            0.366682,
+            0.211812,
+            0.0699022,
+            0.0247565,
+            0.00609538,
+            0.000762755,
+            0.0000853067
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-127.wav",
+        "event": 1,
+        "start": 0.03,
+        "end": 1.01,
+        "features": {
+          "seconds": 0.98,
+          "rmsDb": -15.8379,
+          "crestDb": 13.96,
+          "onsetMs": 34,
+          "halfTime": 0.4816,
+          "modulationDb": 16.6397,
+          "attacksHz": 44.9,
+          "voiced": 0.27,
+          "pitchHz": 51,
+          "centerHz": 314,
+          "bands": [
+            0.313498,
+            0.363676,
+            0.205565,
+            0.0704978,
+            0.0310119,
+            0.0127369,
+            0.00259761,
+            0.000416865
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-127.wav",
+        "event": 2,
+        "start": 1.082,
+        "end": 1.688,
+        "features": {
+          "seconds": 0.606,
+          "rmsDb": -20.6123,
+          "crestDb": 17.3985,
+          "onsetMs": 12,
+          "halfTime": 0.2508,
+          "modulationDb": 16.8229,
+          "attacksHz": 42.9,
+          "voiced": 0.42,
+          "pitchHz": 45,
+          "centerHz": 331,
+          "bands": [
+            0.260463,
+            0.388705,
+            0.211649,
+            0.0801557,
+            0.043444,
+            0.0126077,
+            0.00252029,
+            0.000455378
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/wet-127.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 1.092,
+        "features": {
+          "seconds": 1.09,
+          "rmsDb": -19.1891,
+          "crestDb": 16.2834,
+          "onsetMs": 22,
+          "halfTime": 0.4514,
+          "modulationDb": 11.5848,
+          "attacksHz": 27.5,
+          "voiced": 0.02,
+          "pitchHz": 60,
+          "centerHz": 401,
+          "bands": [
+            0.184409,
+            0.286799,
+            0.306206,
+            0.150155,
+            0.0590382,
+            0.0110764,
+            0.00205348,
+            0.00026235
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/crackle-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.49,
+        "features": {
+          "seconds": 0.49,
+          "rmsDb": -14.8401,
+          "crestDb": 13.2109,
+          "onsetMs": 18,
+          "halfTime": 0.5592,
+          "modulationDb": 11.4631,
+          "attacksHz": 36.7,
+          "voiced": 0.25,
+          "pitchHz": 184,
+          "centerHz": 350,
+          "bands": [
+            0.0698376,
+            0.581054,
+            0.205004,
+            0.0956653,
+            0.0337492,
+            0.0111532,
+            0.00284853,
+            0.00068724
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/gurgle-127.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 1.88,
+        "features": {
+          "seconds": 1.876,
+          "rmsDb": -21.0609,
+          "crestDb": 16.6067,
+          "onsetMs": 14,
+          "halfTime": 0.3977,
+          "modulationDb": 10.8671,
+          "attacksHz": 29.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 476,
+          "bands": [
+            0.116975,
+            0.168615,
+            0.44916,
+            0.170721,
+            0.0762351,
+            0.0164779,
+            0.00173279,
+            0.0000816018
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-127.wav",
+        "event": 1,
+        "start": 0.036,
+        "end": 0.372,
+        "features": {
+          "seconds": 0.336,
+          "rmsDb": -17.3647,
+          "crestDb": 15.0585,
+          "onsetMs": 24,
+          "halfTime": 0.2917,
+          "modulationDb": 14.0335,
+          "attacksHz": 41.7,
+          "voiced": 0.08,
+          "pitchHz": 58,
+          "centerHz": 333,
+          "bands": [
+            0.278433,
+            0.323091,
+            0.249336,
+            0.101417,
+            0.0338165,
+            0.0113069,
+            0.00228864,
+            0.000311236
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-127.wav",
+        "event": 2,
+        "start": 0.496,
+        "end": 0.802,
+        "features": {
+          "seconds": 0.306,
+          "rmsDb": -18.9242,
+          "crestDb": 15.7708,
+          "onsetMs": 12,
+          "halfTime": 0.3203,
+          "modulationDb": 16.1305,
+          "attacksHz": 55.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 370,
+          "bands": [
+            0.242933,
+            0.331601,
+            0.234216,
+            0.126893,
+            0.0503039,
+            0.0113241,
+            0.00237035,
+            0.0003589
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-127.wav",
+        "event": 3,
+        "start": 0.9,
+        "end": 1.192,
+        "features": {
+          "seconds": 0.292,
+          "rmsDb": -18.1359,
+          "crestDb": 15.2995,
+          "onsetMs": 22,
+          "halfTime": 0.2671,
+          "modulationDb": 14.6651,
+          "attacksHz": 37.7,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 354,
+          "bands": [
+            0.257257,
+            0.29971,
+            0.283914,
+            0.10131,
+            0.0455794,
+            0.00970717,
+            0.00219903,
+            0.000323709
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "file": "samples/baseline/airy-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.128,
+        "features": {
+          "seconds": 1.128,
+          "rmsDb": -22.7744,
+          "crestDb": 13.9317,
+          "onsetMs": 58,
+          "halfTime": 0.3777,
+          "modulationDb": 3.7459,
+          "attacksHz": 1.8,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1423,
+          "bands": [
+            0.00891209,
+            0.0505083,
+            0.210744,
+            0.169746,
+            0.319324,
+            0.204479,
+            0.034113,
+            0.00217392
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/whisper-809.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 1.804,
+        "features": {
+          "seconds": 1.802,
+          "rmsDb": -32.3694,
+          "crestDb": 13.9261,
+          "onsetMs": 72,
+          "halfTime": 0.3873,
+          "modulationDb": 6.5048,
+          "attacksHz": 8.3,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 545,
+          "bands": [
+            0.0262661,
+            0.143094,
+            0.482679,
+            0.225227,
+            0.106145,
+            0.0158539,
+            0.000711511,
+            0.0000235523
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/puff-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.218,
+        "features": {
+          "seconds": 0.218,
+          "rmsDb": -21.6773,
+          "crestDb": 12.485,
+          "onsetMs": 34,
+          "halfTime": 0.3945,
+          "modulationDb": 4.9914,
+          "attacksHz": 4.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1451,
+          "bands": [
+            0.0130514,
+            0.0381975,
+            0.210967,
+            0.169563,
+            0.302575,
+            0.228169,
+            0.0351905,
+            0.00228679
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/flutter-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.268,
+        "features": {
+          "seconds": 1.268,
+          "rmsDb": -22.6046,
+          "crestDb": 13.8524,
+          "onsetMs": 38,
+          "halfTime": 0.336,
+          "modulationDb": 5.5997,
+          "attacksHz": 3.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 961,
+          "bands": [
+            0.205246,
+            0.156843,
+            0.160863,
+            0.117145,
+            0.204818,
+            0.132081,
+            0.0216487,
+            0.001355
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/trumpet-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.88,
+        "features": {
+          "seconds": 0.88,
+          "rmsDb": -15.2771,
+          "crestDb": 9.3566,
+          "onsetMs": 18,
+          "halfTime": 0.3818,
+          "modulationDb": 7.7518,
+          "attacksHz": 1.1,
+          "voiced": 1,
+          "pitchHz": 133,
+          "centerHz": 334,
+          "bands": [
+            0.159424,
+            0.371064,
+            0.321179,
+            0.100898,
+            0.0342146,
+            0.0116567,
+            0.00146796,
+            0.0000960991
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/chirp-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.248,
+        "features": {
+          "seconds": 0.248,
+          "rmsDb": -13.4138,
+          "crestDb": 9.6948,
+          "onsetMs": 12,
+          "halfTime": 0.379,
+          "modulationDb": 8.9479,
+          "attacksHz": 4,
+          "voiced": 1,
+          "pitchHz": 205,
+          "centerHz": 407,
+          "bands": [
+            0.00166809,
+            0.490248,
+            0.335628,
+            0.129326,
+            0.0352863,
+            0.0070913,
+            0.000698426,
+            0.0000531424
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/drone-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 2.24,
+        "features": {
+          "seconds": 2.24,
+          "rmsDb": -22.058,
+          "crestDb": 12.3764,
+          "onsetMs": 28,
+          "halfTime": 0.3348,
+          "modulationDb": 11.698,
+          "attacksHz": 50.4,
+          "voiced": 1,
+          "pitchHz": 60,
+          "centerHz": 243,
+          "bands": [
+            0.413473,
+            0.345663,
+            0.149357,
+            0.0572341,
+            0.0284641,
+            0.00549429,
+            0.000304397,
+            0.0000108193
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/double-809.wav",
+        "event": 1,
+        "start": 0.03,
+        "end": 0.376,
+        "features": {
+          "seconds": 0.346,
+          "rmsDb": -16.3834,
+          "crestDb": 9.7113,
+          "onsetMs": 26,
+          "halfTime": 0.4162,
+          "modulationDb": 10.0177,
+          "attacksHz": 8.7,
+          "voiced": 0.54,
+          "pitchHz": 109,
+          "centerHz": 348,
+          "bands": [
+            0.199876,
+            0.41402,
+            0.232632,
+            0.103782,
+            0.0361554,
+            0.0118994,
+            0.00153294,
+            0.000101575
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/double-809.wav",
+        "event": 2,
+        "start": 0.458,
+        "end": 0.78,
+        "features": {
+          "seconds": 0.322,
+          "rmsDb": -18.6347,
+          "crestDb": 9.9843,
+          "onsetMs": 28,
+          "halfTime": 0.3292,
+          "modulationDb": 10.0613,
+          "attacksHz": 18.6,
+          "voiced": 0.73,
+          "pitchHz": 86,
+          "centerHz": 319,
+          "bands": [
+            0.163543,
+            0.527624,
+            0.185547,
+            0.0793817,
+            0.0317753,
+            0.0105923,
+            0.00144129,
+            0.0000954933
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/clappy-809.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 0.692,
+        "features": {
+          "seconds": 0.69,
+          "rmsDb": -19.1054,
+          "crestDb": 16.3367,
+          "onsetMs": 14,
+          "halfTime": 0.3652,
+          "modulationDb": 20.2027,
+          "attacksHz": 53.6,
+          "voiced": 0.3,
+          "pitchHz": 29,
+          "centerHz": 328,
+          "bands": [
+            0.233133,
+            0.422792,
+            0.207442,
+            0.0861572,
+            0.0341881,
+            0.0131569,
+            0.00271318,
+            0.00041833
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/snap-809.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 0.122,
+        "features": {
+          "seconds": 0.118,
+          "rmsDb": -20.6254,
+          "crestDb": 16.6836,
+          "onsetMs": 16,
+          "halfTime": 0.4915,
+          "modulationDb": 20.5087,
+          "attacksHz": 42.4,
+          "voiced": 1,
+          "pitchHz": 23,
+          "centerHz": 322,
+          "bands": [
+            0.258536,
+            0.425138,
+            0.18409,
+            0.0793394,
+            0.0355764,
+            0.0142814,
+            0.00257997,
+            0.000459542
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/rattle-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.378,
+        "features": {
+          "seconds": 1.378,
+          "rmsDb": -16.5011,
+          "crestDb": 14.5425,
+          "onsetMs": 10,
+          "halfTime": 0.3745,
+          "modulationDb": 17.897,
+          "attacksHz": 55.9,
+          "voiced": 0.2,
+          "pitchHz": 53,
+          "centerHz": 281,
+          "bands": [
+            0.296192,
+            0.382265,
+            0.212234,
+            0.074094,
+            0.0275898,
+            0.00675375,
+            0.000780464,
+            0.000090271
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-809.wav",
+        "event": 1,
+        "start": 0.03,
+        "end": 0.302,
+        "features": {
+          "seconds": 0.272,
+          "rmsDb": -14.778,
+          "crestDb": 12.9293,
+          "onsetMs": 12,
+          "halfTime": 0.4706,
+          "modulationDb": 16.7927,
+          "attacksHz": 51.5,
+          "voiced": 0.33,
+          "pitchHz": 26,
+          "centerHz": 333,
+          "bands": [
+            0.293604,
+            0.365163,
+            0.203448,
+            0.0848949,
+            0.0348434,
+            0.0145283,
+            0.00304204,
+            0.000476578
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-809.wav",
+        "event": 2,
+        "start": 0.382,
+        "end": 0.654,
+        "features": {
+          "seconds": 0.272,
+          "rmsDb": -15.4488,
+          "crestDb": 13.6573,
+          "onsetMs": 26,
+          "halfTime": 0.5,
+          "modulationDb": 18.1629,
+          "attacksHz": 62.5,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 337,
+          "bands": [
+            0.259732,
+            0.38265,
+            0.227235,
+            0.0775604,
+            0.0355237,
+            0.0141714,
+            0.00270294,
+            0.000424886
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-809.wav",
+        "event": 3,
+        "start": 0.732,
+        "end": 1,
+        "features": {
+          "seconds": 0.268,
+          "rmsDb": -17.0258,
+          "crestDb": 14.5756,
+          "onsetMs": 28,
+          "halfTime": 0.4104,
+          "modulationDb": 15.973,
+          "attacksHz": 63.4,
+          "voiced": 0.11,
+          "pitchHz": 24,
+          "centerHz": 335,
+          "bands": [
+            0.272261,
+            0.395626,
+            0.196075,
+            0.0772061,
+            0.0417456,
+            0.0134914,
+            0.00314415,
+            0.000450017
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-809.wav",
+        "event": 4,
+        "start": 1.082,
+        "end": 1.37,
+        "features": {
+          "seconds": 0.288,
+          "rmsDb": -17.1105,
+          "crestDb": 14.4393,
+          "onsetMs": 30,
+          "halfTime": 0.5486,
+          "modulationDb": 17.3214,
+          "attacksHz": 52.1,
+          "voiced": 0.2,
+          "pitchHz": 22,
+          "centerHz": 315,
+          "bands": [
+            0.263347,
+            0.410332,
+            0.209736,
+            0.0711996,
+            0.0294797,
+            0.0129935,
+            0.00248203,
+            0.000429773
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/staccato-809.wav",
+        "event": 5,
+        "start": 1.448,
+        "end": 1.662,
+        "features": {
+          "seconds": 0.214,
+          "rmsDb": -23.8673,
+          "crestDb": 18.5872,
+          "onsetMs": 4,
+          "halfTime": 0.2523,
+          "modulationDb": 17.1908,
+          "attacksHz": 46.7,
+          "voiced": 0.17,
+          "pitchHz": 31,
+          "centerHz": 335,
+          "bands": [
+            0.233933,
+            0.406406,
+            0.218755,
+            0.0829302,
+            0.042916,
+            0.0120332,
+            0.00256502,
+            0.000462513
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/wet-809.wav",
+        "event": 1,
+        "start": 0.004,
+        "end": 1.002,
+        "features": {
+          "seconds": 0.998,
+          "rmsDb": -18.4501,
+          "crestDb": 16.0119,
+          "onsetMs": 22,
+          "halfTime": 0.3126,
+          "modulationDb": 11.6672,
+          "attacksHz": 25.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 384,
+          "bands": [
+            0.172092,
+            0.294683,
+            0.349972,
+            0.122709,
+            0.0461978,
+            0.0119797,
+            0.00212396,
+            0.00024231
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/crackle-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.53,
+        "features": {
+          "seconds": 0.53,
+          "rmsDb": -13.4083,
+          "crestDb": 11.9727,
+          "onsetMs": 34,
+          "halfTime": 0.4491,
+          "modulationDb": 11.4269,
+          "attacksHz": 35.8,
+          "voiced": 0.09,
+          "pitchHz": 167,
+          "centerHz": 375,
+          "bands": [
+            0.0872252,
+            0.546253,
+            0.22522,
+            0.0858307,
+            0.0381679,
+            0.0134811,
+            0.00312082,
+            0.000701153
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/gurgle-809.wav",
+        "event": 1,
+        "start": 0.002,
+        "end": 1.848,
+        "features": {
+          "seconds": 1.846,
+          "rmsDb": -21.2342,
+          "crestDb": 17.2042,
+          "onsetMs": 28,
+          "halfTime": 0.4442,
+          "modulationDb": 11.5297,
+          "attacksHz": 34.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 503,
+          "bands": [
+            0.123807,
+            0.191472,
+            0.365591,
+            0.208669,
+            0.0884951,
+            0.0198671,
+            0.00200202,
+            0.0000966384
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-809.wav",
+        "event": 1,
+        "start": 0.048,
+        "end": 0.384,
+        "features": {
+          "seconds": 0.336,
+          "rmsDb": -14.9158,
+          "crestDb": 12.9963,
+          "onsetMs": 22,
+          "halfTime": 0.4464,
+          "modulationDb": 14.604,
+          "attacksHz": 35.7,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 341,
+          "bands": [
+            0.252653,
+            0.3268,
+            0.266416,
+            0.104815,
+            0.0370842,
+            0.010005,
+            0.00193112,
+            0.000295141
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-809.wav",
+        "event": 2,
+        "start": 0.488,
+        "end": 0.764,
+        "features": {
+          "seconds": 0.276,
+          "rmsDb": -18.3547,
+          "crestDb": 15.3386,
+          "onsetMs": 10,
+          "halfTime": 0.5942,
+          "modulationDb": 15.1474,
+          "attacksHz": 47.1,
+          "voiced": 0.33,
+          "pitchHz": 25,
+          "centerHz": 376,
+          "bands": [
+            0.249622,
+            0.337662,
+            0.225577,
+            0.106433,
+            0.0669215,
+            0.0111759,
+            0.00226124,
+            0.00034826
+          ]
+        }
+      },
+      {
+        "file": "samples/baseline/sputter-809.wav",
+        "event": 3,
+        "start": 0.948,
+        "end": 1.194,
+        "features": {
+          "seconds": 0.246,
+          "rmsDb": -18.7075,
+          "crestDb": 15.386,
+          "onsetMs": 28,
+          "halfTime": 0.2927,
+          "modulationDb": 14.4248,
+          "attacksHz": 48.8,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 359,
+          "bands": [
+            0.238726,
+            0.296429,
+            0.284776,
+            0.130233,
+            0.0355948,
+            0.0120359,
+            0.00188638,
+            0.000318848
+          ]
+        }
+      }
+    ]
+  ]
+}

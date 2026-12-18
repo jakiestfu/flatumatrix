@@ -1,0 +1,880 @@
+{
+  "bank": [
+    "wet",
+    "crackle",
+    "gurgle",
+    "sputter",
+    "dribble",
+    "warble"
+  ],
+  "seeds": [
+    37,
+    127,
+    809
+  ],
+  "edges": [
+    125,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "settings": {
+    "wet": {
+      "swell": 0.02,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 1,
+      "wetness": 0.86,
+      "pressure": 0.99,
+      "tension": 0.49,
+      "seal": 0.63,
+      "irregularity": 0.92,
+      "damping": 0.35,
+      "contact": 0.68,
+      "muffling": 0.25,
+      "duration": 1.16
+    },
+    "crackle": {
+      "swell": 0,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 1,
+      "wetness": 0.51,
+      "pressure": 1,
+      "tension": 0.64,
+      "seal": 0.88,
+      "irregularity": 0.93,
+      "damping": 0.71,
+      "contact": 0.56,
+      "muffling": 0.02,
+      "duration": 0.39
+    },
+    "gurgle": {
+      "swell": 0.01,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 1,
+      "wetness": 1,
+      "pressure": 0.93,
+      "tension": 0.33,
+      "seal": 0.65,
+      "irregularity": 0.94,
+      "damping": 0.17,
+      "contact": 0.61,
+      "muffling": 0.2,
+      "duration": 0.79
+    },
+    "sputter": {
+      "swell": 0.74,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 3,
+      "wetness": 0.79,
+      "pressure": 1,
+      "tension": 0.75,
+      "seal": 0.92,
+      "irregularity": 0.31,
+      "damping": 0.68,
+      "contact": 0.42,
+      "muffling": 0.09,
+      "duration": 1
+    },
+    "dribble": {
+      "swell": 0,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 3,
+      "wetness": 0.98,
+      "pressure": 0.93,
+      "seal": 0.79,
+      "tension": 0.49,
+      "irregularity": 0.78,
+      "damping": 0.31,
+      "contact": 0.58,
+      "muffling": 0.14,
+      "duration": 1.13
+    },
+    "warble": {
+      "swell": 0.95,
+      "oral": 0,
+      "reverb": 0,
+      "pulses": 1,
+      "wetness": 0.86,
+      "pressure": 0.79,
+      "tension": 0.71,
+      "seal": 0.9,
+      "irregularity": 0.38,
+      "damping": 0.51,
+      "contact": 0.84,
+      "muffling": 0.31,
+      "duration": 1.25
+    }
+  },
+  "renders": [
+    [
+      {
+        "file": "samples/wet/v03/wet-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.066,
+        "features": {
+          "seconds": 1.066,
+          "rmsDb": -16.3523,
+          "crestDb": 14.8911,
+          "onsetMs": 4,
+          "halfTime": 0.3152,
+          "modulationDb": 14.6384,
+          "attacksHz": 36.6,
+          "voiced": 0.02,
+          "pitchHz": 78,
+          "centerHz": 598,
+          "bands": [
+            0.020958,
+            0.174199,
+            0.448372,
+            0.229759,
+            0.0750194,
+            0.0491686,
+            0.00243889,
+            0.000084415
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/crackle-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.326,
+        "features": {
+          "seconds": 0.326,
+          "rmsDb": -18.2931,
+          "crestDb": 16.9276,
+          "onsetMs": 4,
+          "halfTime": 0.2945,
+          "modulationDb": 15.7234,
+          "attacksHz": 36.8,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1388,
+          "bands": [
+            0.0109874,
+            0.0408402,
+            0.267169,
+            0.152046,
+            0.197562,
+            0.31967,
+            0.0110248,
+            0.00070012
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/gurgle-37.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.788,
+        "features": {
+          "seconds": 0.788,
+          "rmsDb": -18.6582,
+          "crestDb": 17.1516,
+          "onsetMs": 2,
+          "halfTime": 0.2614,
+          "modulationDb": 19.0396,
+          "attacksHz": 40.6,
+          "voiced": 0.06,
+          "pitchHz": 22,
+          "centerHz": 567,
+          "bands": [
+            0.0466531,
+            0.121468,
+            0.502995,
+            0.218416,
+            0.0653043,
+            0.0435794,
+            0.0015333,
+            0.0000511461
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-37.wav",
+        "event": 1,
+        "start": 0.01,
+        "end": 0.246,
+        "features": {
+          "seconds": 0.236,
+          "rmsDb": -16.9656,
+          "crestDb": 14.2093,
+          "onsetMs": 82,
+          "halfTime": 0.6186,
+          "modulationDb": 11.8725,
+          "attacksHz": 16.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 616,
+          "bands": [
+            0.00820936,
+            0.0642856,
+            0.652807,
+            0.143965,
+            0.0703069,
+            0.0589053,
+            0.00148142,
+            0.0000398012
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-37.wav",
+        "event": 2,
+        "start": 0.356,
+        "end": 0.582,
+        "features": {
+          "seconds": 0.226,
+          "rmsDb": -19.551,
+          "crestDb": 14.8139,
+          "onsetMs": 4,
+          "halfTime": 0.6283,
+          "modulationDb": 17.5293,
+          "attacksHz": 22.1,
+          "voiced": 0.71,
+          "pitchHz": 127,
+          "centerHz": 644,
+          "bands": [
+            0.0206921,
+            0.13491,
+            0.386222,
+            0.309094,
+            0.0899466,
+            0.0576536,
+            0.00145409,
+            0.000027706
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-37.wav",
+        "event": 3,
+        "start": 0.656,
+        "end": 0.894,
+        "features": {
+          "seconds": 0.238,
+          "rmsDb": -18.0792,
+          "crestDb": 14.711,
+          "onsetMs": 6,
+          "halfTime": 0.6891,
+          "modulationDb": 13.7002,
+          "attacksHz": 21,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 644,
+          "bands": [
+            0.0197319,
+            0.057273,
+            0.613452,
+            0.165857,
+            0.0713672,
+            0.0705583,
+            0.00171512,
+            0.0000462034
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-37.wav",
+        "event": 1,
+        "start": 0.01,
+        "end": 0.272,
+        "features": {
+          "seconds": 0.262,
+          "rmsDb": -17.832,
+          "crestDb": 15.4508,
+          "onsetMs": 4,
+          "halfTime": 0.3359,
+          "modulationDb": 19.4837,
+          "attacksHz": 53.4,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 510,
+          "bands": [
+            0.0407197,
+            0.184982,
+            0.503971,
+            0.184877,
+            0.0513659,
+            0.0333181,
+            0.000748713,
+            0.0000176218
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-37.wav",
+        "event": 2,
+        "start": 0.41,
+        "end": 0.616,
+        "features": {
+          "seconds": 0.206,
+          "rmsDb": -19.7856,
+          "crestDb": 13.9372,
+          "onsetMs": 6,
+          "halfTime": 0.5437,
+          "modulationDb": 23.4423,
+          "attacksHz": 38.8,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 441,
+          "bands": [
+            0.0638665,
+            0.121848,
+            0.636417,
+            0.121461,
+            0.0356966,
+            0.0203637,
+            0.000342621,
+            0.0000043766
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-37.wav",
+        "event": 3,
+        "start": 0.694,
+        "end": 0.984,
+        "features": {
+          "seconds": 0.29,
+          "rmsDb": -25.2234,
+          "crestDb": 15.6109,
+          "onsetMs": 28,
+          "halfTime": 0.3586,
+          "modulationDb": 23.4467,
+          "attacksHz": 55.2,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 520,
+          "bands": [
+            0.0489984,
+            0.172553,
+            0.426607,
+            0.257619,
+            0.0675007,
+            0.0261017,
+            0.000614437,
+            0.00000568297
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/warble-37.wav",
+        "event": 1,
+        "start": 0.262,
+        "end": 1.218,
+        "features": {
+          "seconds": 0.956,
+          "rmsDb": -16.4027,
+          "crestDb": 13.5715,
+          "onsetMs": 36,
+          "halfTime": 0.569,
+          "modulationDb": 10.2101,
+          "attacksHz": 26.2,
+          "voiced": 0.23,
+          "pitchHz": 157,
+          "centerHz": 569,
+          "bands": [
+            0.0123027,
+            0.0491024,
+            0.626357,
+            0.209027,
+            0.062576,
+            0.0394481,
+            0.00116563,
+            0.0000209562
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "file": "samples/wet/v03/wet-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.108,
+        "features": {
+          "seconds": 1.108,
+          "rmsDb": -16.9506,
+          "crestDb": 15.6702,
+          "onsetMs": 2,
+          "halfTime": 0.287,
+          "modulationDb": 14.6454,
+          "attacksHz": 37.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 583,
+          "bands": [
+            0.019918,
+            0.165902,
+            0.479096,
+            0.213754,
+            0.0716388,
+            0.0468583,
+            0.00272403,
+            0.000109725
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/crackle-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.37,
+        "features": {
+          "seconds": 0.37,
+          "rmsDb": -16.9893,
+          "crestDb": 15.7007,
+          "onsetMs": 4,
+          "halfTime": 0.3135,
+          "modulationDb": 12.4499,
+          "attacksHz": 43.2,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1446,
+          "bands": [
+            0.0107853,
+            0.0389489,
+            0.256491,
+            0.135201,
+            0.204539,
+            0.341542,
+            0.0116216,
+            0.000872157
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/gurgle-127.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.762,
+        "features": {
+          "seconds": 0.762,
+          "rmsDb": -16.5653,
+          "crestDb": 14.9906,
+          "onsetMs": 2,
+          "halfTime": 0.294,
+          "modulationDb": 19.4153,
+          "attacksHz": 51.2,
+          "voiced": 0.03,
+          "pitchHz": 23,
+          "centerHz": 544,
+          "bands": [
+            0.0503981,
+            0.146703,
+            0.498,
+            0.201978,
+            0.0570692,
+            0.0440681,
+            0.00172423,
+            0.0000598353
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-127.wav",
+        "event": 1,
+        "start": 0.01,
+        "end": 0.264,
+        "features": {
+          "seconds": 0.254,
+          "rmsDb": -18.0551,
+          "crestDb": 13.6323,
+          "onsetMs": 86,
+          "halfTime": 0.5984,
+          "modulationDb": 13.6743,
+          "attacksHz": 15.7,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 623,
+          "bands": [
+            0.0134681,
+            0.0576668,
+            0.552017,
+            0.249812,
+            0.074568,
+            0.0509051,
+            0.00152859,
+            0.0000336182
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-127.wav",
+        "event": 2,
+        "start": 0.468,
+        "end": 0.906,
+        "features": {
+          "seconds": 0.438,
+          "rmsDb": -18.4698,
+          "crestDb": 15.4579,
+          "onsetMs": 12,
+          "halfTime": 0.3607,
+          "modulationDb": 13.399,
+          "attacksHz": 18.3,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 627,
+          "bands": [
+            0.0149931,
+            0.0967755,
+            0.501615,
+            0.256275,
+            0.0754134,
+            0.0535641,
+            0.00133454,
+            0.0000293978
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-127.wav",
+        "event": 1,
+        "start": 0.012,
+        "end": 0.316,
+        "features": {
+          "seconds": 0.304,
+          "rmsDb": -16.3757,
+          "crestDb": 14.6927,
+          "onsetMs": 4,
+          "halfTime": 0.6184,
+          "modulationDb": 18.3536,
+          "attacksHz": 29.6,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 560,
+          "bands": [
+            0.0316827,
+            0.152967,
+            0.525887,
+            0.182045,
+            0.0604946,
+            0.0454268,
+            0.00144657,
+            0.0000511911
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-127.wav",
+        "event": 2,
+        "start": 0.45,
+        "end": 1.024,
+        "features": {
+          "seconds": 0.574,
+          "rmsDb": -19.8225,
+          "crestDb": 17.3294,
+          "onsetMs": 4,
+          "halfTime": 0.2927,
+          "modulationDb": 19.3786,
+          "attacksHz": 45.3,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 537,
+          "bands": [
+            0.0509469,
+            0.112729,
+            0.574437,
+            0.162182,
+            0.0516654,
+            0.0472082,
+            0.00080991,
+            0.0000225927
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/warble-127.wav",
+        "event": 1,
+        "start": 0.25,
+        "end": 1.242,
+        "features": {
+          "seconds": 0.992,
+          "rmsDb": -16.5689,
+          "crestDb": 13.2069,
+          "onsetMs": 158,
+          "halfTime": 0.5464,
+          "modulationDb": 11.8648,
+          "attacksHz": 25.2,
+          "voiced": 0.36,
+          "pitchHz": 140,
+          "centerHz": 540,
+          "bands": [
+            0.014077,
+            0.0557301,
+            0.634139,
+            0.206878,
+            0.0562333,
+            0.0319856,
+            0.000941133,
+            0.0000152592
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "file": "samples/wet/v03/wet-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 1.08,
+        "features": {
+          "seconds": 1.08,
+          "rmsDb": -17.1497,
+          "crestDb": 15.5995,
+          "onsetMs": 2,
+          "halfTime": 0.3278,
+          "modulationDb": 15.7299,
+          "attacksHz": 54.6,
+          "voiced": 0.02,
+          "pitchHz": 21,
+          "centerHz": 575,
+          "bands": [
+            0.0297065,
+            0.155497,
+            0.479621,
+            0.21873,
+            0.074562,
+            0.0397356,
+            0.0020704,
+            0.0000775655
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/crackle-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.356,
+        "features": {
+          "seconds": 0.356,
+          "rmsDb": -17.2829,
+          "crestDb": 15.9269,
+          "onsetMs": 4,
+          "halfTime": 0.3371,
+          "modulationDb": 14.47,
+          "attacksHz": 30.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 1295,
+          "bands": [
+            0.00817208,
+            0.0474655,
+            0.304142,
+            0.201299,
+            0.134642,
+            0.292149,
+            0.0111543,
+            0.000975139
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/gurgle-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.774,
+        "features": {
+          "seconds": 0.774,
+          "rmsDb": -18.1819,
+          "crestDb": 16.3699,
+          "onsetMs": 2,
+          "halfTime": 0.2687,
+          "modulationDb": 18.6466,
+          "attacksHz": 54.3,
+          "voiced": 0.03,
+          "pitchHz": 53,
+          "centerHz": 525,
+          "bands": [
+            0.0598295,
+            0.126958,
+            0.533657,
+            0.187052,
+            0.0502095,
+            0.0409418,
+            0.00130293,
+            0.000049019
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-809.wav",
+        "event": 1,
+        "start": 0.01,
+        "end": 0.246,
+        "features": {
+          "seconds": 0.236,
+          "rmsDb": -17.7023,
+          "crestDb": 13.1116,
+          "onsetMs": 4,
+          "halfTime": 0.5847,
+          "modulationDb": 12.0602,
+          "attacksHz": 8.5,
+          "voiced": 0.57,
+          "pitchHz": 157,
+          "centerHz": 550,
+          "bands": [
+            0.00876529,
+            0.0355159,
+            0.668218,
+            0.193238,
+            0.0529931,
+            0.0392471,
+            0.00198509,
+            0.0000368056
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/sputter-809.wav",
+        "event": 2,
+        "start": 0.362,
+        "end": 0.912,
+        "features": {
+          "seconds": 0.55,
+          "rmsDb": -20.2377,
+          "crestDb": 15.0577,
+          "onsetMs": 4,
+          "halfTime": 0.4327,
+          "modulationDb": 15.1228,
+          "attacksHz": 25.5,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 490,
+          "bands": [
+            0.0319436,
+            0.114206,
+            0.598983,
+            0.192693,
+            0.0417072,
+            0.0196642,
+            0.000790555,
+            0.0000124712
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-809.wav",
+        "event": 1,
+        "start": 0.008,
+        "end": 0.29,
+        "features": {
+          "seconds": 0.282,
+          "rmsDb": -16.7106,
+          "crestDb": 15.0366,
+          "onsetMs": 4,
+          "halfTime": 0.3546,
+          "modulationDb": 17.6096,
+          "attacksHz": 46.1,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 598,
+          "bands": [
+            0.0307762,
+            0.156495,
+            0.454722,
+            0.242942,
+            0.0609736,
+            0.0521791,
+            0.00182288,
+            0.0000889876
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/dribble-809.wav",
+        "event": 2,
+        "start": 0.416,
+        "end": 1.026,
+        "features": {
+          "seconds": 0.61,
+          "rmsDb": -19.8566,
+          "crestDb": 17.4884,
+          "onsetMs": 6,
+          "halfTime": 0.259,
+          "modulationDb": 20.8337,
+          "attacksHz": 50.8,
+          "voiced": 0.04,
+          "pitchHz": 20,
+          "centerHz": 511,
+          "bands": [
+            0.0541462,
+            0.125284,
+            0.58832,
+            0.148897,
+            0.0407043,
+            0.0416502,
+            0.000963137,
+            0.0000350358
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/warble-809.wav",
+        "event": 1,
+        "start": 0,
+        "end": 0.084,
+        "features": {
+          "seconds": 0.084,
+          "rmsDb": -29.4348,
+          "crestDb": 15.5127,
+          "onsetMs": 66,
+          "halfTime": 0.8095,
+          "modulationDb": 15.7451,
+          "attacksHz": 11.9,
+          "voiced": 0,
+          "pitchHz": null,
+          "centerHz": 361,
+          "bands": [
+            0.0692556,
+            0.181952,
+            0.623441,
+            0.106094,
+            0.0103103,
+            0.00855961,
+            0.000382055,
+            0.00000490285
+          ]
+        }
+      },
+      {
+        "file": "samples/wet/v03/warble-809.wav",
+        "event": 2,
+        "start": 0.296,
+        "end": 1.246,
+        "features": {
+          "seconds": 0.95,
+          "rmsDb": -16.732,
+          "crestDb": 13.8451,
+          "onsetMs": 74,
+          "halfTime": 0.5621,
+          "modulationDb": 12.3148,
+          "attacksHz": 25.3,
+          "voiced": 0.12,
+          "pitchHz": 137,
+          "centerHz": 542,
+          "bands": [
+            0.0140491,
+            0.0555632,
+            0.59779,
+            0.239806,
+            0.0609523,
+            0.0305688,
+            0.00124112,
+            0.0000294577
+          ]
+        }
+      }
+    ]
+  ]
+}

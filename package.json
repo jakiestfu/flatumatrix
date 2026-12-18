@@ -1,0 +1,37 @@
+{
+  "name": "flatumatrix-workspace",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jakiestfu/flatumatrix.git"
+  },
+  "packageManager": "pnpm@12.9.1",
+  "type": "module",
+  "scripts": {
+    "build:libs": "pnpm --filter @flatumatrix/web... run build",
+    "build": "pnpm run build:libs && pnpm --filter @flatumatrix/lab run build",
+    "dev": "pnpm run build:libs && pnpm --filter @flatumatrix/lab run dev",
+    "test": "pnpm run build:libs && node --experimental-strip-types --test tests/*.test.mjs",
+    "samples": "node scripts/render.mjs --all --out samples",
+    "analyze": "pnpm run samples --stats",
+    "render": "node scripts/render.mjs",
+    "measure": "node scripts/render.mjs --measure",
+    "pack:libs": "pnpm run build:libs && pnpm -r --filter \"./packages/*\" --filter \"!@flatumatrix/eva-ui\" pack --pack-destination \"$(pwd)/dist\"",
+    "wet": "pnpm --filter @flatumatrix/core run build && node scripts/wet.mjs",
+    "showcase": "pnpm --filter @flatumatrix/core run build && node scripts/showcase.mjs",
+    "listen": "pnpm --filter @flatumatrix/core run build && node scripts/listen.mjs",
+    "noise": "pnpm benchmark expanded && node scripts/noise.mjs",
+    "reel": "pnpm --filter @flatumatrix/core run build && node scripts/reel.mjs",
+    "compare": "node scripts/render.mjs --compare",
+    "benchmark": "pnpm --filter @flatumatrix/core run build && node scripts/benchmark.mjs",
+    "fit": "node scripts/render.mjs --fit",
+    "audition": "pnpm --filter @flatumatrix/core run build && node scripts/audition.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "prettier": "^3.6.2",
+    "@flatumatrix/cli": "workspace:*",
+    "@flatumatrix/core": "workspace:*",
+    "@flatumatrix/web": "workspace:*"
+  }
+}

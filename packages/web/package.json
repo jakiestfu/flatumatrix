@@ -1,0 +1,32 @@
+{
+  "name": "@flatumatrix/web",
+  "version": "0.4.0",
+  "description": "Web Audio and AudioWorklet adapter for Flatumatrix",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jakiestfu/flatumatrix.git",
+    "directory": "packages/web"
+  },
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./processor.js": "./dist/processor.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && esbuild src/processor.ts --bundle --platform=browser --format=esm --target=es2022 --outfile=dist/processor.js",
+    "prepack": "pnpm run build"
+  },
+  "dependencies": {
+    "@flatumatrix/core": "workspace:^"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}

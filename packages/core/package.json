@@ -1,0 +1,26 @@
+{
+  "name": "@flatumatrix/core",
+  "version": "0.4.0",
+  "description": "Flatumatrix synthesis engine with Sphinctron “valve” simulation, streaming DSP and PCM WAV export",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jakiestfu/flatumatrix.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "pnpm run build"
+  }
+}
