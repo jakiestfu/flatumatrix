@@ -1,59 +1,41 @@
-# IAF voice and evidence
+# IAF research communications
 
-We write as the fictional Institute of Applied Flatulence. Our imaginary lab treats an obvious noise as an unresolved engineering problem. Everyone in the lab is taking it personally. Nobody in the copy is allowed to laugh.
+Write as the research team at the Institute of Applied Flatulence. Our field is **computational flatulodynamics**. We use AI to translate mechanisms described in scientific papers into working acoustic models. We speak in the first-person plural. The instrument is already in service.
 
-## Who did what
+Open with the finding. Give one detail precise enough to reproduce. Leave the reader one click away from hearing it. Two or three sentences usually suffice.
 
-| Name | Role | When to use it |
+## House style
+
+- Start with a real observation from the literature or the terminal. Borrow the paper’s vocabulary and invent one plausible IAF term for the part the authors left unresolved.
+- Let the reader infer the joke. No origin story, founder confession, wink, fictional disclaimer, or explanation of the acronym’s double meaning.
+- Put AI in the methods when relevant. Codex assisted implementation. The audio comes from a deterministic physical model.
+- Attribute published work to its authors. Reserve invented terminology for our own instrument and procedures. Never invent citations, affiliations, measurements, endorsements or claims of clinical validity.
+- Use one or two names per dispatch. Leave the rest in the lab.
+
+## Language from the literature
+
+| Source | Language to draw on | IAF extension |
 | --- | --- | --- |
-| **IAF** (Institute of Applied Flatulence) | The fictional research group | The team receives feedback, issues findings and occasionally convenes a committee. |
-| **Flatumatrix** | The synthesis engine | It renders the same seeded sound in a browser or from the command line. |
-| **F.A.R.T.** (Fluid Acoustics Research Terminal) | The interactive demo | Readers open it, hold Space, orbit the model and export a WAV. |
-| **Sphinctron** | The underlying “valve” simulation inside Flatumatrix | It models the opening, contact and rebound that shape the sound. |
+| [Ancalle et al., Physics of flatulence, 2021, abstract 3aAB6](https://acousticalsociety.org/wp-content/uploads/2021/11/Seattle_Program.pdf#page=169) | Acoustic frequency, tissue vibration, resonant frequency, high-speed videography, the trumpet mouthpiece analogy | Terminal embouchure, the tightening that gives Squeaker its final pitch rise |
+| [Giordano, Physical modeling of a conical lip reed instrument, 2018](https://pubmed.ncbi.nlm.nih.gov/29390784/) | Lip motion, pressure and velocity near the aperture, aerodynamic force | Intergluteal reed coupling |
+| [Acoustic excitation of bubbles released from a nozzle](https://pubmed.ncbi.nlm.nih.gov/18537298/) | Gas neck collapse, rapid volume change, bubble excitation | Secondary glug onset |
+| [Ancalle et al., APS Division of Fluid Dynamics, 2022](https://meetings-archive.aps.org/dfd/2022/z07/6/) | Acoustic characteristics, experimental spectrograms, event duration, S.H.A.R.T. apparatus | Post-emission occupancy, the interval during which the room remains audible |
 
-Choose the name that explains the change. Keep the periods in F.A.R.T. and expand the acronym once when space permits. Save the other names for a reply or technical detail. For a full introduction, try this cadence.
+The last column belongs to IAF. S.H.A.R.T. belongs to the APS authors. The brass and bubble papers describe separate physical systems. Our model uses simplified analogues.
 
-> At the Institute of Applied Flatulence (IAF), we built a synthesis engine called Flatumatrix. Its “valve” simulation, Sphinctron, was closing too fast for us to see. We now conduct inspections at half speed in the Fluid Acoustics Research Terminal (F.A.R.T.).
+## Instrument register
 
-Use the actual package names `@flatumatrix/core`, `@flatumatrix/web` and `@flatumatrix/cli` in code. The command is `flatumatrix`.
+- **IAF** (Institute of Applied Flatulence) issues findings.
+- **Flatumatrix** is the synthesis engine. The [implementation](https://github.com/jakiestfu/flatumatrix) includes the CLI and the browser adapter.
+- **F.A.R.T.** (Fluid Acoustics Research Terminal) is the [public instrument](https://jakiestfu.github.io/flatumatrix/).
+- **Sphinctron** is the pressure-driven “valve” simulation. The 33,418 tracers in the close-up illustrate flow. They do not generate the sound.
 
-## Choose one discrepancy
+## Calibration samples
 
-Start with an observation small enough to reproduce. Give it the kind of institutional response normally reserved for a launch failure. End while the reader is still deciding whether the team needed to do that. The link should answer a question the reader already has.
+> We have isolated the room’s contribution to the event. The source was active for 320 milliseconds. The Flathedral has a nominal decay time of 4.5 seconds.
 
-Original fragments for calibrating the voice follow.
+> In Squeaker, the acoustic frequency rises as the aperture closes. We have released the final 250 milliseconds for independent review.
 
-- “We heard your feedback. The leak was visible from only one angle.”
-- “The committee has agreed on a definition of wet. We have lost agreement on dry.”
-- “The discharge lasted 320 milliseconds. The Flathedral continued to comment.”
-- “Requests for a shorter release have been forwarded to the Department of Internal Affairs.”
+> The IAF has adopted a common seed for interlaboratory comparison. Please reproduce the incident using 37.
 
-## Vocabulary shelf
-
-**From the published abstract.** [Ancalle et al., Physics of flatulence, JASA 150, A164 (2021)](https://doi.org/10.1121/10.0007996) · [Readable abstract](https://www.researchgate.net/publication/356363417_Physics_of_flatulence). Short phrases from the abstract include “high-speed videography”, “acoustic frequency”, “resonant frequencies” and “a trumpet’s mouthpiece”. The researchers compared sound production to buzzing lips and reported recordings involving humans, guinea pigs and whoopee cushions. That last detail is real. Only the abstract was checked.
-
-**From the software.** Reproducible seeds, an oscillating “valve”, pressure swell, wet film, leakage, adjustable tension, The Flathedral, offline WAV rendering, half-speed playback, and an orbitable close-up. Distinguish the audio model from the illustrative flow display. Use relative units for the leak and aperture readings. A reasonable test is to hold Space on the Wet preset and press L to switch to half speed during the take.
-
-**Invented inside IAF.** Post-seal regret, the terminal squeak coefficient, Department of Transient Emissions, intergluteal phase alignment, acceptable leakage envelope, acoustic alibi, the Second Law of Containment. Pick at most one. Give the term a job, such as naming the brief rise in pitch just before closure. Avoid decorating every noun.
-
-**Evidence boundary.** The abstract is prior work by other researchers. Do not call it our paper, put invented terms in its authors’ mouths, or invent studies, customer quotes, performance results, acceptance by a journal or medical uses. “We heard your feedback” fits the actual request to replace the flat close-up with an orbitable one. If no real request exists, start from an observation instead. The absurdity comes from the seriousness of the response.
-
-## One change, three treatments
-
-Use this exercise to check that the same fact reads differently across the three platforms. The real request was for a close-up that could rotate. The close-up now tracks 33,418 particles, including the original 650.
-
-| Audience | Point of entry | What pays it off |
-| --- | --- | --- |
-| X | “We heard your feedback. F.A.R.T. now lets you inspect a leak from any angle. We have accounted for all 33,418 particles.” | Clip begins on the moving iris. Pull back to reveal the instrument name. |
-| Reddit | “I built a synth called Flatumatrix and somebody asked why they couldn’t rotate the leak.” | Explain why the old side view hid depth. Give the reader a Wet preset to orbit and ask where the motion stops matching what they hear. |
-| HN | Sphinctron’s pressure-driven oscillator, two tracer densities in the demo | A reproducible failure in sustained flow, how upstream dye injection fixed it and why it changes no audio samples. |
-
-## Inputs for one run
-
-- Project change and the real complaint, if any
-- Reproducible action and the sound or sight it produces
-- Demo URL, optional source URL and publication reference
-- Intended audience or subreddit
-- Optional clip, screenshot or measurement with its test conditions
-
-Use a bracketed placeholder for a missing URL. Never substitute localhost in public-facing material.
+Use the [320 ms Trumpet in The Flathedral](https://jakiestfu.github.io/flatumatrix/?preset=trumpet&space=longHall&reverb=0.65&reverbTone=0.36) or [dry Squeaker](https://jakiestfu.github.io/flatumatrix/?preset=squeaker&reverb=0) to check these examples. Link directly to the relevant setup. The [wet study](https://github.com/jakiestfu/flatumatrix/blob/main/references/WET.md) measures acoustic distance. Listener judgments remain open.

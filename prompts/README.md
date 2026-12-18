@@ -2,13 +2,13 @@
 
 The **Institute of Applied Flatulence (IAF)** presents **F.A.R.T.** (Fluid Acoustics Research Terminal), the interactive demo for **Flatumatrix**. The synthesis engine uses **Sphinctron** to simulate the “valve”.
 
-Start with [the IAF voice and naming guide](voice.md). Choose a platform prompt and supply a real change, a demo link and a reproducible observation.
+Start with [the IAF research voice and literature](voice.md). We report advances in computational flatulodynamics. Supply an observation and a link to the experiment. Use the examples below for format only.
 
 | Platform | Working prompt | Voice |
 | --- | --- | --- |
 | X / Twitter | [Three announcement angles](twitter-prompt.md) | Research group releasing a finding |
-| Reddit | [Community-specific build log](reddit-prompt.md) | Maker asking someone to try one thing |
-| Hacker News | [Author interview and evidence sheet](hn-prompt.md) | Engineer explaining the oddest thing that worked |
+| Reddit | [Research notes by community](reddit-prompt.md) | IAF team requesting replication |
+| Hacker News | [Research brief](hn-prompt.md) | Lab reporting a testable result |
 
 ## Examples collected 17 December 2026
 

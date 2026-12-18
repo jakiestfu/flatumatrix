@@ -1,13 +1,11 @@
-# Reddit writing prompt
+# Reddit research notes
 
-Read [the voice notes](voice.md) and [Reddit examples](reddit.md). Write one title and one 100–180 word post for the supplied community. If none is supplied, make two alternatives, one for audio makers and one for graphics programmers. Write as the person who made the thing. Disclose that relationship naturally and check the community’s current rules before using the draft. Do not publish.
+Read [IAF house style and sources](voice.md). Use [the Reddit examples](reddit.md) only for community context. Write as researchers reporting a finding from our lab. Give a short title and 40 to 75 words. End with one reproducible question and a direct link to the experimental setup.
 
-Open with a small problem that got out of hand. The title should say what someone can play with. In the body, allow a single sentence of IAF bureaucracy to escape into an otherwise candid build log. Use “we heard your feedback” only for an actual change. Show the old behavior and the fix in one sentence each. Include a direct demo link and one experiment that takes less than a minute.
+Our group is the Institute of Applied Flatulence (IAF). We use AI to translate published acoustic mechanisms into Flatumatrix. Readers can repeat the experiment in our Fluid Acoustics Research Terminal (F.A.R.T.). Sphinctron is our “valve” model. Use only the names the observation needs.
 
-Call the playable demo **F.A.R.T.** (Fluid Acoustics Research Terminal) when linking it. Choose one more name that fits the reader.
+- **Audio.** Ask listeners to isolate the terminal pitch rise with the same seed and one modulation lane disabled.
+- **Graphics.** Report a discrepancy between visible aperture and residual downstream motion. Ask the reader to inspect it at half speed. Keep the tracer field distinct from the oscillator.
+- **General science or software.** Compare the same emission in two rooms. Ask when the event should be considered over.
 
-- For sound designers, introduce **Flatumatrix**, the synthesis engine. Pick a preset and ask for a listening judgment about one specific transition. For example, does the end of Squeaker sound like a seal tightening or someone turning a pitch knob? Keep the other controls fixed.
-- For graphics programmers, explain how the display uses the opening reported by **Sphinctron**, the “valve” simulation. Describe what happens to a particle at closure and why the close-up needs more samples. Mention a genuine tradeoff and invite a technical suggestion.
-- For a personal project community, describe the moment a reasonable person would have stopped. Let the **Institute of Applied Flatulence (IAF)** explain what happened next. “At this point the institute requested a second camera angle.”
-
-End with one question a reader could answer after trying the demo. Avoid a corporate sign-off, vague requests for feedback and the cadence of a tweet thread.
+For an unspecified community, give two variants. No individual maker, development diary, exaggerated struggle, generic request for feedback or explanation of the humor. Do not publish.
