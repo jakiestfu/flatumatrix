@@ -19,6 +19,13 @@ function Mix({ live, running, end }: Playback) {
   const fading = running && (frame?.time ?? 0) >= end - fadeSeconds
   const mix = Math.round(100 * (frame?.reverbMix ?? 0))
   const value = running ? (fading ? Math.round(100 * (frame?.volume ?? 0)) : mix) : 0
+  const status = !running
+    ? 'Fire offline'
+    : fading
+      ? 'Fading out'
+      : mix === 100
+        ? 'Full reverb'
+        : 'Fire locked on'
   useEffect(() => {
     if (!running || fading) return
     const warning = window.setInterval(() => playSfx('alert'), 1200)
@@ -27,19 +34,17 @@ function Mix({ live, running, end }: Playback) {
   return (
     <>
       <span className="meltdown-state">
-        <RadioTower aria-hidden="true" />
-        {!running
-          ? 'Fire offline'
-          : fading
-            ? 'Fading out'
-            : mix === 100
-              ? 'Full reverb'
-              : 'Fire locked on'}
-        <span>Moisture 100%</span>
+        <span>
+          <RadioTower aria-hidden="true" /> {status}
+        </span>
+        <span>
+          Moisture <b>100%</b>
+        </span>
       </span>
       <span className="meltdown-mix">
         <span>
-          {spaces.longHall.label} / {fading || !running ? 'Volume' : 'Mix'}
+          {spaces.longHall.label}
+          <span className="meltdown-quantity">{fading || !running ? 'Volume' : 'Mix'}</span>
         </span>
         <strong>{value}%</strong>
         <span className="meltdown-track" aria-hidden="true">
@@ -48,8 +53,11 @@ function Mix({ live, running, end }: Playback) {
       </span>
       <span className="meltdown-note">
         {running
-          ? 'Automatic fade armed. Press Esc to stop early.'
-          : 'All quiet. Drain to resume testing.'}
+          ? fading
+            ? 'Output fading.'
+            : 'Automatic fade armed.'
+          : 'Drain to resume testing.'}
+        {running && <span className="meltdown-shortcut"> Press Esc to stop early.</span>}
       </span>
     </>
   )

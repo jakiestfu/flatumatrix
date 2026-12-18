@@ -834,8 +834,9 @@ main button.reset-params:enabled:hover {background:var(--gold);color:var(--ink)}
 }
 .flight-console .eu-emg-msg {display:grid;gap:clamp(12px,2.5dvh,20px);font:500 14px/1.4 var(--font-mono)}
 .meltdown-state,.meltdown-mix {text-transform:uppercase;display:flex;align-items:center;gap:6px;font:700 clamp(15px,4.8vw,21px)/1 var(--heading);letter-spacing:.05em}
-.meltdown-state {color:#ff7251}
-.meltdown-state span {margin-left:auto}
+.meltdown-state {color:#ff7251;justify-content:space-between}
+.meltdown-state>span {display:flex;align-items:center;gap:.28em}
+.meltdown-quantity::before {content:' / '}
 .meltdown-state svg {width:1em;height:1em;animation:pulse 1.2s ease-in-out infinite alternate}
 .meltdown-mix {display:grid;grid-template-columns:1fr auto;align-items:baseline;color:#ffefce}
 .meltdown-mix strong {color:#ffbe59;font:italic 900 1.45em/1 var(--heading);font-variant-numeric:tabular-nums}
@@ -850,13 +851,63 @@ main button.reset-params:enabled:hover {background:var(--gold);color:var(--ink)}
 }
 .flight-console .eu-emg-ack[data-variant=emergency]:hover {background:white}
 .flight-console .eu-emg-ack:focus-visible {outline:2px solid white;outline-offset:3px}
-@media(max-height:420px){
- .flight-console .eu-emg-dock {gap:9px;padding:16px 20px}
- .flight-console .eu-emg-head {grid-template-columns:1fr auto 1fr;gap:4px}
- .flight-console .eu-emg-title {grid-area:1/2;font-size:min(8vw,11dvh)}
- .flight-console .eu-emg-code {text-align:right;font-size:10px}
+@media (pointer:coarse), (max-width:640px), (max-height:480px) {
+ .meltdown-shortcut {display:none}
+ .flight-console .eu-emg {
+   --edge-x:max(21px,env(safe-area-inset-left),env(safe-area-inset-right));
+   --edge-y:max(18px,env(safe-area-inset-top),env(safe-area-inset-bottom));
+   -webkit-text-size-adjust:100%;
+ }
+ .flight-console .eu-emg-tile {filter:none}
+ .flight-console .eu-emg-wall {opacity:.68}
+ .flight-console .eu-emg-dock {
+   container-type:inline-size;
+   width:min(448px,100% - 2 * var(--edge-x));max-height:calc(100% - 2 * var(--edge-y));
+   padding:clamp(22px,4dvh,36px) clamp(16px,5vw,30px);
+   gap:clamp(12px,3.4dvh,28px);overscroll-behavior:contain;
+   outline:4px solid #180509;box-shadow:0 0 0 6px var(--hazard),0 6px 48px #100009;
+ }
+ .flight-console .eu-emg-head {gap:clamp(8px,2dvh,16px) 4px}
+ .flight-console .eu-emg-jp {margin:0;font-size:clamp(15px,5.7cqi,20px)}
+ .flight-console .eu-emg-code {font-size:clamp(11px,4cqi,14px)}
+ .flight-console .eu-emg-title {font-size:min(21.8cqi,11dvh);line-height:1.2;letter-spacing:.02em}
+ .flight-console .eu-emg-msg {gap:clamp(12px,3.6dvh,28px)}
+ .meltdown-state,.meltdown-mix {font-size:clamp(15px,6.2cqi,22px);letter-spacing:.025em}
+ .meltdown-state b {color:#fff1d3}
+ .meltdown-mix {align-items:center;row-gap:10px}
+ .meltdown-quantity {display:block;margin-top:5px;font:500 clamp(12px,4.6cqi,16px)/1.1 var(--font-mono);letter-spacing:.1em;color:#ff996f}
+ .meltdown-quantity::before {content:none}
+ .meltdown-mix strong {font-size:min(16cqi,8dvh);line-height:1.2;min-width:0}
+ .meltdown-note {font-size:clamp(12px,4.2cqi,15px);line-height:1.2}
+ .flight-console .eu-emg-ack[data-variant=emergency] {
+   height:clamp(48px,8dvh,64px);padding-inline:6px;font-size:clamp(18px,8.6cqi,29px);
+   white-space:normal;letter-spacing:.035em;touch-action:manipulation
+ }
+}
+/* A short screen keeps the alarm at left and the live control under the right thumb. */
+@media (min-width:520px) and (max-height:480px) {
+ .flight-console .eu-emg-dock {
+   width:min(760px,100% - 2 * var(--edge-x));
+   grid-template-columns:repeat(2,minmax(0,1fr));padding:clamp(18px,6dvh,30px) 4vw;
+   grid-template-areas:"heading meter" "state action" "note action";
+   gap:clamp(8px,3dvh,16px) 5vw
+ }
+ .flight-console .eu-emg-head {grid-area:heading;gap:8px 2px;padding-bottom:9px}
+ .flight-console .eu-emg-title {font-size:min(10.1cqi,15dvh)}
+ .flight-console .eu-emg-code {font-size:11px}
  .flight-console .eu-emg-jp {font-size:15px}
- .flight-console .eu-emg-msg {gap:7px}
+ .flight-console .eu-emg-msg {display:contents}
+ .meltdown-state {grid-area:state;font-size:clamp(13px,3.1cqi,19px)}
+ .meltdown-mix {grid-area:meter;font-size:clamp(16px,3.7cqi,24px)}
+ .meltdown-mix strong {font-size:min(7.5cqi,14dvh)}
+ .meltdown-quantity {font-size:13px}
+ .meltdown-note {grid-area:note;font-size:12px;text-align:left}
+ .flight-console .eu-emg-ack[data-variant=emergency] {grid-area:action;height:100%;min-height:48px;font-size:clamp(18px,4.2cqi,28px)}
+}
+@media (max-width:519px) and (max-height:480px) {
+ .flight-console .eu-emg-dock {padding:16px;gap:9px}
+ .flight-console .eu-emg-msg,.flight-console .eu-emg-head {gap:7px}
+ .meltdown-note {display:none}
  .meltdown-state,.meltdown-mix {font-size:16px}
 }
 
@@ -1147,7 +1198,7 @@ main u {text-decoration-thickness:1px;text-underline-offset:.14em}
 .digits svg {width:.726em;flex:none}
 .timestamp span {display:inline-block;min-width:8ch;text-align:right}
 .tank-head .percent {width:4.5ch;flex:none;justify-content:flex-end}
-.meltdown-mix strong {min-width:4.5ch;text-align:right}
+.meltdown-mix strong {text-align:right}
 .fader output,.motion small,.inspector dd,.levels dd {text-align:right}
 .levels dd {padding-right:.1em}
 .route-toggle b {min-width:2ch;text-align:right}
